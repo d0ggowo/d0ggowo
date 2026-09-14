@@ -14,7 +14,7 @@ Here you can find my latest scripts and programs, I'm still learning and aim to 
 ### I also have experience within:
 * shader creation (HLSL)
 * procedural mesh generation
-* programming and data management (SQL) 
+* tool programming and data management (SQL) 
 * writing documentation
 
 
